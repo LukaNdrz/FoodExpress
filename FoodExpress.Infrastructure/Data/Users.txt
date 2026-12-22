@@ -1,0 +1,4 @@
+// Users.txt
+// ID | Username | Password | Email | Role
+1001 | ana_food | pass123 | ana@example.com | customer
+9001 | food_admin | secureAdmin | admin@foodexpress.ge | admin
